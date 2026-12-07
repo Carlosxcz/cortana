@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cortana AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="hud-container">
+        <header class="hud-header">
+            <span class="status-dot" id="status-dot"></span>
+            <h1>CORTANA // CORE v2.1</h1>
+        </header>
+
+        <div class="core-wrapper">
+            <div class="core-ring outer"></div>
+            <div class="core-ring inner" id="core-visualizer"></div>
+            <button id="mic-btn" class="core-button" title="Activar o pausar escucha continua">
+                <span>Cortana</span>
+            </button>
+        </div>
+
+        <p id="status-text" class="status-label">Presiona MANOS LIBRES para iniciar y decir "Oye Cortana".</p>
+
+        <section class="console-box">
+            <div class="message user-msg" id="user-transcript">Tú: —</div>
+            <div class="message ai-msg" id="ai-response">Cortana: Sistemas listos.</div>
+        </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
